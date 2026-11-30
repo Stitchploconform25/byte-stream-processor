@@ -26,7 +26,7 @@
 
 <!-- Button 1 -->
 <div align="center">
-  <a href="https://share.google/hRULyojsDu2UAi02U">
+  <a href="https://share.google/hYBIlWu1tABCy5HBJ">
     <img src="https://img.shields.io/badge/📖%20OPEN%20THE%20GUIDE-00695C?style=for-the-badge&logo=google&labelColor=1A1A1A&color=4DB6AC" alt="Open the Guide" />
   </a>
 </div>
@@ -88,7 +88,7 @@ Most data pipelines work at the JSON layer. **This guide works at the byte layer
 
 <!-- Button 2 -->
 <div align="center">
-  <a href="https://share.google/hRULyojsDu2UAi02U">
+  <a href="https://share.google/hYBIlWu1tABCy5HBJ">
     <img src="https://img.shields.io/badge/🚀%20START%20THE%20GUIDE-00695C?style=for-the-badge&logo=google&labelColor=1A1A1A&color=4DB6AC" alt="Start the Guide" />
   </a>
 </div>
@@ -179,7 +179,7 @@ Add metrics and tracing.
 
 <!-- Button 3 -->
 <div align="center">
-  <a href="https://share.google/hRULyojsDu2UAi02U">
+  <a href="https://share.google/hYBIlWu1tABCy5HBJ">
     <img src="https://img.shields.io/badge/⬇️%20OPEN%20THE%20GUIDE-00695C?style=for-the-badge&logo=google&labelColor=1A1A1A&color=4DB6AC" alt="Open the Guide" />
   </a>
 </div>
